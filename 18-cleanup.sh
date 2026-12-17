@@ -1,7 +1,7 @@
 #!/bin/bash
 
 source_dir=$1
-days={$2:-14}
+days=${2:-14}
 
 R="\e[31m"
 G="\e[32m"
